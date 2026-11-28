@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-event-story-2026",
+  "kind": "event_story",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-event-story-2026/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-event-story-2026/",
+  "status": "ready"
+}
